@@ -389,10 +389,10 @@ export default function LogisticsMap() {
       <div className="w-full max-w-6xl min-w-0">
 
         <div className="text-center mb-6 sm:mb-8 px-2">
-          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-blue-500 uppercase tracking-wide mb-3 sm:mb-4">
+          <h2 className="ys-title text-ys-ink text-3xl sm:text-4xl mb-3">
             {t("map.title")}
           </h2>
-          <p className="text-gray-400 text-sm mt-2">
+          <p className="text-ys-muted text-sm mt-2">
             {t("map.subtitle")}
           </p>
         </div>

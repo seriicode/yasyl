@@ -95,10 +95,10 @@ export function Partners() {
 
   return (
     <section className="page-container py-8 sm:py-12 min-w-0 overflow-hidden">
-      <h2 className="text-2xl sm:text-3xl font-bold text-blue-500 uppercase tracking-wide mb-3 sm:mb-4 text-center">
+      <h2 className="ys-title text-ys-ink text-3xl sm:text-4xl mb-3 text-center">
         {t("partners.title")}
       </h2>
-      <p className="text-sm text-gray-500 text-center mb-6 sm:mb-8 px-2">
+      <p className="text-sm text-ys-muted text-center mb-6 sm:mb-8 px-2">
         {t("partners.subtitle")}
       </p>
 
@@ -118,11 +118,11 @@ export function Partners() {
 }
 
 const REVIEWS = [
-  { id: 1, name: "John Smith", verified: true, title: "Amazing Service!", text: "The team delivered exactly what we needed, on time and with great attention to detail.", rating: 4, avatar: "/reviews/john.jpg" },
-  { id: 2, name: "Sarah Lee", verified: true, title: "Amazing Service!", text: "The team delivered exactly what we needed, on time and with great attention to detail.", rating: 4, avatar: "/reviews/sarah.jpg" },
-  { id: 3, name: "Mike Johnson", verified: true, title: "Amazing Service!", text: "The team delivered exactly what we needed, on time and with great attention to detail.", rating: 4, avatar: "/reviews/mike.jpg" },
-  { id: 4, name: "Anna Brown", verified: true, title: "Amazing Service!", text: "The team delivered exactly what we needed, on time and with great attention to detail.", rating: 5, avatar: "/reviews/anna.jpg" },
-  { id: 5, name: "David Kim", verified: true, title: "Amazing Service!", text: "The team delivered exactly what we needed, on time and with great attention to detail.", rating: 4, avatar: "/reviews/david.jpg" },
+  { id: 1, name: "John Smith", verified: true, title: "Clear booking flow", text: "I compared air and truck options, booked in a few minutes, and tracked the parcel the same day.", rating: 4, avatar: "/reviews/john.jpg" },
+  { id: 2, name: "Sarah Lee", verified: true, title: "Useful rate calculator", text: "The calculator made it easy to explain costs to our team before we confirmed the shipment.", rating: 4, avatar: "/reviews/sarah.jpg" },
+  { id: 3, name: "Mike Johnson", verified: true, title: "Smooth international send", text: "Documents, pickup, and tracking stayed in one place from the first quote to delivery.", rating: 4, avatar: "/reviews/mike.jpg" },
+  { id: 4, name: "Anna Brown", verified: true, title: "Easy to follow", text: "Status updates were simple to read, and support answered our questions without a long wait.", rating: 5, avatar: "/reviews/anna.jpg" },
+  { id: 5, name: "David Kim", verified: true, title: "Good for repeat shipping", text: "Once the account was set up, creating the next shipment felt much faster than our old process.", rating: 4, avatar: "/reviews/david.jpg" },
 ];
 
 const GAP = 24;
@@ -255,7 +255,7 @@ function Reviews() {
   const next = () => setCurrent((p) => Math.min(p + 1, maxIndex));
 
   return (
-    <section id="reviews" className="bg-blue-500 py-8 sm:py-12 min-w-0 overflow-hidden scroll-mt-24">
+    <section id="reviews" className="bg-ys-navy py-10 sm:py-14 min-w-0 overflow-hidden scroll-mt-24">
       <div className="page-container">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-6">
           <div className="min-w-0">
@@ -302,8 +302,8 @@ function Reviews() {
                 key={review.id}
                 review={review}
                 width={cardWidth}
-                title={review.userSubmitted ? "" : t("reviews.items.title")}
-                text={review.userSubmitted ? review.text : t("reviews.items.text")}
+                title={review.userSubmitted ? "" : (review.title || t("reviews.items.title"))}
+                text={review.userSubmitted ? review.text : (review.text || t("reviews.items.text"))}
               />
             ))}
           </div>

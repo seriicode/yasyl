@@ -26,16 +26,16 @@ function FooterAccordion({ title, children, defaultOpen = false }) {
   const [open, setOpen] = useState(defaultOpen);
 
   return (
-    <div className="lg:hidden border-b border-gray-200/80 last:border-b-0">
+    <div className="lg:hidden border-b border-white/10 last:border-b-0">
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
         className="w-full flex items-center justify-between py-4 text-left bg-transparent border-none cursor-pointer font-[inherit]"
         aria-expanded={open}
       >
-        <span className="text-sm font-bold text-gray-900 uppercase tracking-wide">{title}</span>
+        <span className="text-sm font-bold text-white uppercase tracking-wide">{title}</span>
         <LuChevronDown
-          className={`w-5 h-5 text-gray-400 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+          className={`w-5 h-5 text-slate-400 transition-transform duration-200 ${open ? "rotate-180" : ""}`}
           aria-hidden="true"
         />
       </button>
@@ -59,7 +59,7 @@ function FooterLinksContent() {
             <li key={link.labelKey}>
               <a
                 href={link.href}
-                className="text-xs font-semibold text-blue-500 uppercase tracking-wide no-underline hover:text-blue-700 hover:translate-x-0.5 inline-block transition-all duration-150"
+                className="text-xs font-semibold text-slate-300 uppercase tracking-wide no-underline hover:text-white hover:translate-x-0.5 inline-block transition-all duration-150"
               >
                 {t(`footer.links.${link.labelKey}`)}
               </a>
@@ -103,14 +103,14 @@ function FooterContactContent() {
       {contact.map((item) => {
         const inner = (
           <>
-            <span className="w-9 h-9 shrink-0 rounded-lg bg-blue-50 text-blue-500 flex items-center justify-center">
+            <span className="w-9 h-9 shrink-0 rounded-lg bg-white/10 text-cyan-300 flex items-center justify-center">
               {item.icon}
             </span>
             <div className="min-w-0 pt-0.5">
-              <p className="text-[11px] font-bold text-gray-900 uppercase tracking-widest mb-0.5">
+              <p className="text-[11px] font-bold text-white uppercase tracking-widest mb-0.5">
                 {t(`footer.contact.${item.labelKey}`)}
               </p>
-              <p className="text-sm text-gray-500 leading-relaxed break-words m-0">{item.value}</p>
+              <p className="text-sm text-slate-300 leading-relaxed break-words m-0">{item.value}</p>
             </div>
           </>
         );
@@ -141,12 +141,12 @@ function FooterNewsletter({ name, setName, email, setEmail, agreeEmail, setAgree
   const { t } = useTranslation();
 
   return (
-    <div className="bg-blue-500 rounded-2xl sm:rounded-3xl p-5 sm:p-6 flex flex-col gap-4 shadow-lg shadow-blue-500/20 h-full">
+    <div className="bg-white/5 border border-white/10 rounded-2xl sm:rounded-3xl p-5 sm:p-6 flex flex-col gap-4 h-full">
       <div>
         <h3 className="text-white font-bold text-sm uppercase tracking-wide text-center mb-2">
           {t("footer.newsletter.title")}
         </h3>
-        <p className="text-blue-100 text-xs text-center leading-relaxed">
+        <p className="text-slate-300 text-xs text-center leading-relaxed">
           {t("footer.newsletter.description")}
         </p>
       </div>
@@ -174,7 +174,7 @@ function FooterNewsletter({ name, setName, email, setEmail, agreeEmail, setAgree
           onChange={(e) => setAgreeEmail(e.target.checked)}
           className="mt-1 shrink-0 accent-white w-4 h-4"
         />
-        <span className="text-xs text-blue-100 leading-relaxed">
+        <span className="text-xs text-slate-300 leading-relaxed">
           {t("footer.newsletter.agreeEmail")}
         </span>
       </label>
@@ -186,14 +186,14 @@ function FooterNewsletter({ name, setName, email, setEmail, agreeEmail, setAgree
           onChange={(e) => setAgreePhone(e.target.checked)}
           className="mt-1 shrink-0 accent-white w-4 h-4"
         />
-        <span className="text-xs text-blue-100 leading-relaxed">
+        <span className="text-xs text-slate-300 leading-relaxed">
           {t("footer.newsletter.agreePhone")}
         </span>
       </label>
 
       <button
         type="button"
-        className="w-full min-h-[44px] bg-white text-blue-500 text-sm font-bold uppercase tracking-wider rounded-full border-none cursor-pointer hover:bg-blue-50 hover:shadow-md active:scale-[0.98] transition-all duration-150 font-[inherit] mt-1"
+        className="w-full min-h-[44px] bg-ys-brand text-white text-sm font-bold uppercase tracking-wider rounded-full border-none cursor-pointer hover:bg-ys-brand-dark hover:shadow-md active:scale-[0.98] transition-all duration-150 font-[inherit] mt-1"
       >
         {t("footer.newsletter.subscribe")}
       </button>
@@ -221,34 +221,36 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-gray-50 border-t border-gray-200/80 min-w-0">
+    <footer className="bg-ys-navy text-white border-t border-white/10 min-w-0">
       <div className="page-container py-10 sm:py-14">
         <div className="hidden lg:grid lg:grid-cols-12 gap-8 xl:gap-10 min-w-0">
           <div className="lg:col-span-3 flex flex-col gap-5 min-w-0">
             <a href="/" className="inline-flex items-center gap-2.5 no-underline w-fit group">
-              <img src={yuuLogo} alt={t("footer.brand.name")} className="h-9 w-auto transition-transform duration-200 group-hover:scale-105" />
+              <span className="inline-flex items-center rounded-xl bg-white px-2.5 py-1.5">
+                <img src={yuuLogo} alt={t("footer.brand.name")} className="h-8 w-auto transition-transform duration-200 group-hover:scale-105" />
+              </span>
             </a>
-            <p className="text-sm text-gray-500 leading-relaxed">
+            <p className="text-sm text-slate-300 leading-relaxed">
               {t("footer.brand.tagline")}
             </p>
             <button
               type="button"
               onClick={() => setReviewOpen(true)}
-              className="w-fit min-h-[44px] px-5 bg-blue-500 text-white text-xs font-bold uppercase tracking-widest rounded-full border-none cursor-pointer hover:bg-blue-600 hover:shadow-lg hover:shadow-blue-500/25 active:scale-[0.98] transition-all duration-150 font-[inherit]"
+              className="w-fit min-h-[44px] px-5 bg-ys-brand text-white text-xs font-bold uppercase tracking-widest rounded-full border-none cursor-pointer hover:bg-ys-brand-dark hover:shadow-lg hover:shadow-blue-500/25 active:scale-[0.98] transition-all duration-150 font-[inherit]"
             >
               {t("footer.brand.writeReview")}
             </button>
           </div>
 
           <div className="lg:col-span-2 min-w-0">
-            <h2 className="text-xs font-bold text-gray-900 uppercase tracking-widest mb-5">
+            <h2 className="text-xs font-bold text-white uppercase tracking-widest mb-5">
               {t("footer.sections.usefulLinks")}
             </h2>
             <FooterLinksContent />
           </div>
 
           <div className="lg:col-span-3 min-w-0">
-            <h2 className="text-xs font-bold text-gray-900 uppercase tracking-widest mb-5">
+            <h2 className="text-xs font-bold text-white uppercase tracking-widest mb-5">
               {t("footer.sections.contactUs")}
             </h2>
             <FooterContactContent />
@@ -262,28 +264,30 @@ export default function Footer() {
         <div className="hidden md:grid lg:hidden md:grid-cols-2 gap-6 min-w-0">
           <div className="flex flex-col gap-5 min-w-0">
             <a href="/" className="inline-flex items-center gap-2.5 no-underline w-fit">
-              <img src={yuuLogo} alt={t("footer.brand.name")} className="h-9 w-auto" />
+              <span className="inline-flex items-center rounded-xl bg-white px-2.5 py-1.5">
+                <img src={yuuLogo} alt={t("footer.brand.name")} className="h-8 w-auto" />
+              </span>
             </a>
-            <p className="text-sm text-gray-500 leading-relaxed">
+            <p className="text-sm text-slate-300 leading-relaxed">
               {t("footer.brand.tagline")}
             </p>
             <button
               type="button"
               onClick={() => setReviewOpen(true)}
-              className="w-fit min-h-[44px] px-5 bg-blue-500 text-white text-xs font-bold uppercase tracking-widest rounded-full border-none cursor-pointer hover:bg-blue-600 transition-colors font-[inherit]"
+              className="w-fit min-h-[44px] px-5 bg-ys-brand text-white text-xs font-bold uppercase tracking-widest rounded-full border-none cursor-pointer hover:bg-ys-brand-dark transition-colors font-[inherit]"
             >
               {t("footer.brand.writeReview")}
             </button>
           </div>
           <FooterNewsletter {...newsletterProps} />
           <div className="min-w-0">
-            <h2 className="text-xs font-bold text-gray-900 uppercase tracking-widest mb-4">
+            <h2 className="text-xs font-bold text-white uppercase tracking-widest mb-4">
               {t("footer.sections.usefulLinks")}
             </h2>
             <FooterLinksContent />
           </div>
           <div className="min-w-0">
-            <h2 className="text-xs font-bold text-gray-900 uppercase tracking-widest mb-4">
+            <h2 className="text-xs font-bold text-white uppercase tracking-widest mb-4">
               {t("footer.sections.contactUs")}
             </h2>
             <FooterContactContent />
@@ -291,17 +295,19 @@ export default function Footer() {
         </div>
 
         <div className="md:hidden min-w-0">
-          <div className="flex flex-col gap-5 pb-6 border-b border-gray-200/80 mb-2">
+          <div className="flex flex-col gap-5 pb-6 border-b border-white/10 mb-2">
             <a href="/" className="inline-flex items-center gap-2.5 no-underline w-fit">
-              <img src={yuuLogo} alt={t("footer.brand.name")} className="h-9 w-auto" />
+              <span className="inline-flex items-center rounded-xl bg-white px-2.5 py-1.5">
+                <img src={yuuLogo} alt={t("footer.brand.name")} className="h-8 w-auto" />
+              </span>
             </a>
-            <p className="text-sm text-gray-500 leading-relaxed">
+            <p className="text-sm text-slate-300 leading-relaxed">
               {t("footer.brand.tagline")}
             </p>
             <button
               type="button"
               onClick={() => setReviewOpen(true)}
-              className="w-full min-h-[44px] px-5 bg-blue-500 text-white text-xs font-bold uppercase tracking-widest rounded-full border-none cursor-pointer hover:bg-blue-600 transition-colors font-[inherit]"
+              className="w-full min-h-[44px] px-5 bg-ys-brand text-white text-xs font-bold uppercase tracking-widest rounded-full border-none cursor-pointer hover:bg-ys-brand-dark transition-colors font-[inherit]"
             >
               {t("footer.brand.writeReview")}
             </button>
@@ -321,9 +327,9 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-gray-200 bg-white">
+      <div className="border-t border-white/10 bg-black/20">
         <div className="page-container py-4 text-center">
-          <p className="text-xs text-gray-400">{t("footer.copyright")}</p>
+          <p className="text-xs text-slate-400">{t("footer.copyright")}</p>
         </div>
       </div>
 

@@ -96,32 +96,33 @@
     "copyright": "© 2026 All rights reserved \"YuuSell\""
   },
   "services": {
-    "title": "Our Services",
-    "subtitle": "International solutions for all your shipping and delivery needs",
+    "kicker": "Services",
+    "title": "Freight for every lane",
+    "subtitle": "Air, ocean, and road options for parcels, pallets, vehicles, and marketplace inventory.",
     "items": {
       "airCargo": {
         "title": "Air Cargo",
-        "description": "We receive, label, pack, and ship your products directly to Amazon FBA warehouses. 100% compliant with Amazon's requirements — no delays."
+        "description": "Fast international air freight with tracking, customs support, and economy or express booking."
       },
       "truckCargo": {
         "title": "Truck Cargo",
-        "description": "We receive, label, pack, and ship your products directly to Amazon FBA warehouses. 100% compliant with Amazon's requirements — no delays."
+        "description": "LTL and FTL road freight for regional and cross-border shipments with clear pickup windows."
       },
       "seaCargo": {
         "title": "Sea Cargo",
-        "description": "We receive, label, pack, and ship your products directly to Amazon FBA warehouses. 100% compliant with Amazon's requirements — no delays."
+        "description": "LCL and FCL ocean freight for larger volumes, with container options and sailing schedules."
       },
       "autoShipping": {
         "title": "Auto Shipping",
-        "description": "We receive, label, pack, and ship your products directly to Amazon FBA warehouses. 100% compliant with Amazon's requirements — no delays."
+        "description": "Vehicle transport with route planning, condition notes, and delivery updates along the way."
       },
       "transportCargo": {
         "title": "Transport Cargo",
-        "description": "We receive, label, pack, and ship your products directly to Amazon FBA warehouses. 100% compliant with Amazon's requirements — no delays."
+        "description": "Flexible overland cargo for commercial loads that need reliable road capacity."
       },
       "amazonFba": {
         "title": "Amazon FBA",
-        "description": "We receive, label, pack, and ship your products directly to Amazon FBA warehouses. 100% compliant with Amazon's requirements — no delays."
+        "description": "Prep, label, and inbound shipping support for inventory moving into Amazon fulfillment centers."
       }
     }
   },
@@ -152,7 +153,8 @@
     "successAlert": "Thank you, {{name}}! We'll contact you soon."
   },
   "steps": {
-    "title": "HOW DOES THIS WORK",
+    "kicker": "Process",
+    "title": "How shipping works",
     "subtitle": "Step-by-step shipping process — clear, fast, and convenient.",
     "step1": {
       "title": "Calculate",
@@ -186,8 +188,9 @@
       "experienceLine1": "Years of",
       "experienceLine2": "experience"
     },
+    "kicker": "Company",
     "title": "About Us",
-    "description": "Step-by-step shipping process — clear, fast, and convenient. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text.",
+    "description": "YuuSell helps individuals and businesses book international freight, compare service options, and follow shipments in one account.",
     "stats": {
       "assetsLabel1": "Value of Assets",
       "assetsLabel2": "Handled",
@@ -199,19 +202,19 @@
   },
   "partners": {
     "title": "Our Partners",
-    "subtitle": "International solutions for all your shipping and delivery needs"
+    "subtitle": "Carriers, marketplaces, and logistics networks we work alongside."
   },
   "reviews": {
-    "title": "Reviews YuuSell",
-    "subtitle": "International solutions for all your shipping and delivery needs",
+    "title": "What customers say",
+    "subtitle": "Notes from people who booked, tracked, and received shipments with YuuSell.",
     "nav": {
       "previous": "Previous review",
       "next": "Next review",
       "slide": "Review slide {{n}}"
     },
     "items": {
-      "title": "Amazing Service!",
-      "text": "The team delivered exactly what we needed, on time and with great attention to detail."
+      "title": "Clear booking flow",
+      "text": "I compared service options, booked in a few minutes, and tracked the parcel the same day."
     }
   },
   "common": {

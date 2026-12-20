@@ -5,17 +5,16 @@ export default function Services() {
   const { t } = useTranslation();
 
   return (
-    <section className="page-container py-8 sm:py-12 min-w-0">
-      <div className="mb-6">
-        <h2 className="text-2xl sm:text-3xl font-bold text-blue-500 uppercase tracking-wide mb-2 sm:mb-4">
+    <section className="page-container py-10 sm:py-14 min-w-0">
+      <div className="mb-7 sm:mb-9 max-w-2xl">
+        <p className="ys-kicker mb-3">{t("services.kicker")}</p>
+        <h2 className="ys-title text-ys-ink text-3xl sm:text-4xl mb-3">
           {t("services.title")}
         </h2>
-        <p className="text-sm text-gray-500">
+        <p className="text-sm sm:text-base text-ys-muted">
           {t("services.subtitle")}
         </p>
       </div>
-
-      <div className="border-t border-dashed border-blue-300 mb-6 sm:mb-8" />
 
       <ServicesGrid />
     </section>

@@ -9,14 +9,6 @@ import { isAuthenticated, getStoredUser } from "../utils/auth";
 const LANGUAGES = [
   { code: "RU", flag: "🇷🇺", nameKey: "russian", popular: true },
   { code: "EN", flag: "EN", nameKey: "english", popular: true },
-  { code: "ZH", flag: "🇨🇳", nameKey: "chinese", popular: true },
-  { code: "UZ", flag: "🇺🇿", nameKey: "uzbek", popular: true },
-  { code: "DE", flag: "🇩🇪", nameKey: "german", popular: false },
-  { code: "TR", flag: "🇹🇷", nameKey: "turkish", popular: false },
-  { code: "KZ", flag: "🇰🇿", nameKey: "kazakh", popular: false },
-  { code: "JA", flag: "🇯🇵", nameKey: "japanese", popular: false },
-  { code: "KO", flag: "🇰🇷", nameKey: "korean", popular: false },
-  { code: "AR", flag: "🇦🇪", nameKey: "arabic", popular: false },
 ];
 
 const NAV_LINKS = [
@@ -81,11 +73,11 @@ function getCodeByLocale(locale) {
 function NavLink({ href, label, active, onClick, mobile = false }) {
   const isRoute = href.startsWith("/");
   const base = mobile
-    ? "block w-full text-left text-base font-medium px-4 py-3.5 bg-transparent border-0 shadow-none transition-colors duration-150"
-    : "text-sm font-medium px-3 py-1.5 bg-transparent border-0 shadow-none rounded-none transition-colors duration-150";
+    ? "block w-full text-left text-base font-semibold px-4 py-3.5 rounded-xl bg-transparent border-0 shadow-none transition-colors duration-150"
+    : "text-[13px] font-semibold px-3 py-2 rounded-full bg-transparent border-0 shadow-none transition-colors duration-150";
   const stateClass = active
-    ? "text-blue-500"
-    : "text-gray-700 hover:text-blue-500";
+    ? "text-ys-brand bg-blue-50"
+    : "text-slate-600 hover:text-ys-ink hover:bg-slate-50";
 
   const className = `${base} no-underline ${stateClass}`;
 
@@ -159,7 +151,7 @@ function SearchBar({ compact = false }) {
         className={`
           flex items-center h-full w-full rounded-full pl-3 pr-[5.5rem] sm:pr-[6.25rem]
           transition-all duration-200
-          ${focused ? "bg-white border border-blue-500 shadow-sm" : "bg-gray-100 border border-transparent"}
+          ${focused ? "bg-white border border-ys-brand shadow-sm" : "bg-slate-100 border border-transparent"}
         `}
       >
         <LuSearch className="w-4 h-4 text-gray-400 mr-2 shrink-0" />
@@ -182,7 +174,7 @@ function SearchBar({ compact = false }) {
       <button
         type="submit"
         className="search-field-btn absolute right-1 top-1/2 -translate-y-1/2
-          bg-blue-600 hover:bg-blue-700 text-white text-[11px] sm:text-xs font-semibold
+          bg-ys-brand hover:bg-ys-brand-dark text-white text-[11px] sm:text-xs font-semibold
           px-3 sm:px-4 h-8 rounded-full transition-colors whitespace-nowrap"
       >
         {t("header.search.button")}
@@ -388,19 +380,23 @@ function LanguageSwitcher({ className = "", preferPlacement = "auto", elevated =
             onSelect={() => handleSelect(lang)}
           />
         ))}
-        <div className="h-px bg-gray-100 my-1" />
-        <div className="text-[11px] font-semibold text-gray-400 px-3.5 pt-2.5 pb-1 tracking-wide uppercase">
-          {t("header.languages.other")}
-        </div>
-        {others.map((lang) => (
-          <LangItem
-            key={lang.code}
-            lang={lang}
-            name={t(`header.languages.${lang.nameKey}`)}
-            isSelected={selected.code === lang.code}
-            onSelect={() => handleSelect(lang)}
-          />
-        ))}
+        {others.length > 0 && (
+          <>
+            <div className="h-px bg-gray-100 my-1" />
+            <div className="text-[11px] font-semibold text-gray-400 px-3.5 pt-2.5 pb-1 tracking-wide uppercase">
+              {t("header.languages.other")}
+            </div>
+            {others.map((lang) => (
+              <LangItem
+                key={lang.code}
+                lang={lang}
+                name={t(`header.languages.${lang.nameKey}`)}
+                isSelected={selected.code === lang.code}
+                onSelect={() => handleSelect(lang)}
+              />
+            ))}
+          </>
+        )}
       </div>
     </div>
   );
@@ -442,30 +438,41 @@ export default function Header() {
   return (
     <header
       className={`
-        sticky top-0 z-50 w-full bg-white border-b border-gray-100
+        sticky top-0 z-50 w-full bg-white/90 backdrop-blur-xl border-b border-ys-line
         transition-shadow duration-300 min-w-0
-        ${scrolled ? "shadow-[0_1px_3px_rgba(0,0,0,0.07),0_4px_16px_rgba(0,0,0,0.05)]" : "shadow-none"}
+        ${scrolled ? "shadow-[0_10px_30px_rgba(11,27,51,0.08)]" : "shadow-none"}
       `}
     >
       <div className="page-container">
-        <div className="flex items-center gap-3 h-14 sm:h-16 min-w-0">
+        <div className="flex items-center gap-3 h-16 sm:h-[4.25rem] min-w-0">
           <a href="/" className="flex items-center gap-2 no-underline shrink-0">
             <img src={yuuLogo} alt={t("header.logoAlt")} className="h-7 sm:h-8 w-auto" />
           </a>
 
-          <div className="hidden lg:block flex-1 min-w-0" />
+          <nav className="hidden xl:flex items-center gap-1 ml-3 min-w-0">
+            {NAV_LINKS.map((link) => (
+              <NavLink
+                key={link.href}
+                href={link.href}
+                label={t(`header.nav.${link.labelKey}`)}
+                active={activeLink === link.href}
+              />
+            ))}
+          </nav>
 
-          <div className="hidden lg:flex items-center gap-3 min-w-0 flex-1 max-w-md">
-            <SearchBar />
+          <div className="hidden lg:flex items-center gap-3 min-w-0 flex-1 justify-end">
+            <div className="hidden 2xl:block w-full max-w-[18rem]">
+              <SearchBar />
+            </div>
           </div>
 
           <a
-            href="tel:+78005553535"
-            className="hidden xl:flex items-center gap-1.5 text-sm font-medium text-gray-900
-              no-underline px-2.5 py-1.5 rounded-lg hover:bg-gray-100 transition-colors shrink-0"
+            href="tel:+19412889573"
+            className="hidden 2xl:flex items-center gap-1.5 text-sm font-semibold text-ys-ink
+              no-underline px-2.5 py-1.5 rounded-lg hover:bg-slate-50 transition-colors shrink-0"
           >
-            <span className="text-blue-500"><LuPhone className="w-4 h-4" /></span>
-            +7 (800) 555-35-35
+            <span className="text-ys-brand"><LuPhone className="w-4 h-4" /></span>
+            +1 941 288 95 73
           </a>
 
           <div className="hidden lg:flex items-center gap-2 shrink-0">
@@ -473,8 +480,8 @@ export default function Header() {
             {user ? (
               <Link
                 to="/profile"
-                className="flex items-center justify-center h-10 w-10 rounded-full bg-blue-500 text-white text-sm font-semibold
-                  no-underline hover:bg-blue-600 transition-all font-[inherit]"
+                className="flex items-center justify-center h-10 w-10 rounded-full bg-ys-brand text-white text-sm font-semibold
+                  no-underline hover:bg-ys-brand-dark transition-all font-[inherit]"
               >
                 {profileInitial}
               </Link>
@@ -482,14 +489,14 @@ export default function Header() {
               <>
                 <Link
                   to="/signup"
-                  className="flex items-center h-10 px-4 bg-gray-100 text-gray-900 rounded-full text-sm font-semibold
-                    no-underline cursor-pointer hover:bg-blue-600 hover:text-white transition-all font-[inherit]">
+                  className="flex items-center h-10 px-4 bg-slate-100 text-ys-ink rounded-full text-sm font-semibold
+                    no-underline cursor-pointer hover:bg-slate-200 transition-all font-[inherit]">
                   {t("header.auth.signUp")}
                 </Link>
                 <Link
                   to="/login"
-                  className="flex items-center h-10 px-4 bg-blue-500 text-white rounded-full text-sm font-semibold
-                    no-underline hover:bg-blue-600 font-[inherit]">
+                  className="flex items-center h-10 px-4 bg-ys-brand text-white rounded-full text-sm font-semibold
+                    no-underline hover:bg-ys-brand-dark font-[inherit]">
                   {t("header.auth.logIn")}
                 </Link>
               </>
@@ -499,7 +506,7 @@ export default function Header() {
           <button
             type="button"
             className="lg:hidden ml-auto flex items-center justify-center w-11 h-11 rounded-xl
-              text-gray-800 hover:bg-gray-100 border-none bg-transparent cursor-pointer"
+              text-ys-ink hover:bg-slate-100 border-none bg-transparent cursor-pointer"
             onClick={() => setMenuOpen((v) => !v)}
             aria-label={menuOpen ? t("header.menu.close") : t("header.menu.open")}
             aria-expanded={menuOpen}
@@ -512,7 +519,7 @@ export default function Header() {
           <SearchBar compact />
         </div>
 
-        <nav className="hidden lg:flex items-center justify-center gap-0.5 pb-2 overflow-x-auto scrollbar-none">
+        <nav className="hidden lg:flex xl:hidden items-center justify-center gap-1 pb-3 overflow-x-auto scrollbar-none">
           {NAV_LINKS.map((link) => (
             <NavLink
               key={link.href}
@@ -565,12 +572,12 @@ export default function Header() {
 
             <div className="shrink-0 p-4 border-t border-gray-100 flex flex-col gap-3">
               <a
-                href="tel:+78005553535"
-                className="flex items-center justify-center gap-2 h-11 rounded-xl bg-gray-50 text-gray-900
+                href="tel:+19412889573"
+                className="flex items-center justify-center gap-2 h-11 rounded-xl bg-slate-50 text-ys-ink
                   no-underline text-sm font-semibold"
               >
-                <span className="text-blue-500"><LuPhone className="w-4 h-4" /></span>
-                +7 (800) 555-35-35
+                <span className="text-ys-brand"><LuPhone className="w-4 h-4" /></span>
+                +1 941 288 95 73
               </a>
               <LanguageSwitcher
                 className="w-full [&>button]:w-full [&>button]:justify-center"
@@ -582,7 +589,7 @@ export default function Header() {
                   <Link
                     to="/profile"
                     onClick={closeMenu}
-                    className="col-span-2 flex h-11 items-center justify-center rounded-full bg-blue-500 text-white text-sm font-semibold no-underline hover:bg-blue-600"
+                      className="col-span-2 flex h-11 items-center justify-center rounded-full bg-ys-brand text-white text-sm font-semibold no-underline hover:bg-ys-brand-dark"
                   >
                     <span className="flex items-center justify-center h-8 w-8 rounded-full bg-white/20 text-sm font-semibold">
                       {profileInitial}
@@ -600,7 +607,7 @@ export default function Header() {
                     <Link
                       to="/login"
                       onClick={closeMenu}
-                      className="h-11 flex items-center justify-center rounded-full bg-blue-500 text-white text-sm font-semibold no-underline"
+                      className="h-11 flex items-center justify-center rounded-full bg-ys-brand text-white text-sm font-semibold no-underline"
                     >
                       {t("header.auth.logIn")}
                     </Link>

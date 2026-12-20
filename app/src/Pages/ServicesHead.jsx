@@ -16,6 +16,10 @@ export default function ServicesHead() {
           <span className="text-gray-900 font-medium">{t("breadcrumb.title")}</span>
         </div>
 
+        <div className="mb-8 max-w-2xl">
+          <p className="ys-kicker mb-3">YuuSell</p>
+          <h1 className="ys-title text-ys-ink text-3xl sm:text-4xl">{t("breadcrumb.title")}</h1>
+        </div>
         <ServicesGrid />
       </section>
       <Footer />

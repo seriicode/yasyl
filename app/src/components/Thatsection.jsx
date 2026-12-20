@@ -21,7 +21,7 @@ export default function PromoBanner() {
 
   return (
     <section className="page-container py-6 sm:py-8 min-w-0">
-      <div className="relative rounded-2xl sm:rounded-3xl bg-blue-500 overflow-hidden flex flex-col lg:flex-row lg:min-h-70">
+      <div className="relative rounded-[1.75rem] bg-ys-navy overflow-hidden flex flex-col lg:flex-row lg:min-h-70">
 
         <div className="flex flex-col justify-center px-5 py-8 sm:px-10 sm:py-10 z-10 w-full lg:max-w-[320px] shrink-0">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-white uppercase leading-tight mb-3">

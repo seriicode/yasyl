@@ -263,7 +263,7 @@ export default function AuthPage() {
 
   return (
     <>
-      <section className="min-w-0 bg-[#f5f6f8]">
+      <section className="min-w-0 bg-ys-bg">
         <div className="page-container py-6 sm:py-8 lg:py-10">
           <nav
             aria-label="Breadcrumb"
@@ -289,7 +289,7 @@ export default function AuthPage() {
 
             <div className="w-full max-w-[440px] mx-auto lg:mx-0 lg:ml-auto order-2">
               <div className="bg-white rounded-3xl shadow-[0_4px_32px_rgba(0,0,0,0.08)] border border-gray-100 px-6 sm:px-8 py-8 sm:py-10">
-                <h1 className="text-xl sm:text-2xl font-bold text-[#1e2a4a] text-center mb-6 uppercase tracking-wide">
+                <h1 className="text-xl sm:text-2xl font-extrabold text-ys-ink text-center mb-6 tracking-tight">
                   {mode === "signup" ? t("title.signUp") : t("title.login")}
                 </h1>
 
@@ -299,7 +299,7 @@ export default function AuthPage() {
                     onClick={() => switchMode("login")}
                     className={`h-11 text-xs sm:text-sm font-bold uppercase tracking-wide rounded-lg border-none cursor-pointer transition-all duration-200 font-[inherit]
                       ${mode === "login"
-                        ? "bg-[#3b63f1] text-white shadow-sm"
+                        ? "bg-ys-brand text-white shadow-sm"
                         : "bg-transparent text-gray-500 hover:text-gray-700"}`}
                   >
                     {t("tabs.logIn")}
@@ -309,7 +309,7 @@ export default function AuthPage() {
                     onClick={() => switchMode("signup")}
                     className={`h-11 text-xs sm:text-sm font-bold uppercase tracking-wide rounded-lg border-none cursor-pointer transition-all duration-200 font-[inherit]
                       ${mode === "signup"
-                        ? "bg-[#3b63f1] text-white shadow-sm"
+                        ? "bg-ys-brand text-white shadow-sm"
                         : "bg-transparent text-gray-500 hover:text-gray-700"}`}
                   >
                     {t("tabs.signUp")}
@@ -353,7 +353,7 @@ export default function AuthPage() {
                             verifyCode.trim().length !== 6 ||
                             !pendingOnboardingToken
                               ? "bg-[#b8c8f8] cursor-not-allowed"
-                              : "bg-[#3b63f1] hover:bg-[#2d52e0] cursor-pointer"
+                              : "bg-ys-brand hover:bg-ys-brand-dark cursor-pointer"
                           }`}
                       >
                         {verifyLoading ? "Verifying..." : "Verify"}
@@ -420,7 +420,7 @@ export default function AuthPage() {
                           className={`w-full min-h-[44px] text-white text-sm font-bold uppercase tracking-wider rounded-2xl border-none transition-colors duration-150 font-[inherit]
                             ${forgotLoading || !forgotEmail.trim()
                               ? "bg-[#b8c8f8] cursor-not-allowed"
-                              : "bg-[#3b63f1] hover:bg-[#2d52e0] cursor-pointer"}`}
+                              : "bg-ys-brand hover:bg-ys-brand-dark cursor-pointer"}`}
                         >
                           {forgotLoading ? "Sending..." : "Send reset link"}
                         </button>
@@ -463,7 +463,7 @@ export default function AuthPage() {
                       disabled={!isLoginFormValid || loading}
                       className={`mt-2 w-full min-h-[48px] text-white text-sm font-bold uppercase tracking-wider rounded-2xl border-none transition-colors duration-150 font-[inherit] flex items-center justify-center gap-2
                         ${isLoginFormValid && !loading
-                          ? "bg-[#3b63f1] hover:bg-[#2d52e0] cursor-pointer"
+                          ? "bg-ys-brand hover:bg-ys-brand-dark cursor-pointer"
                           : "bg-[#b8c8f8] cursor-not-allowed"}`}
                     >
                       {t("submit.logIn")}
@@ -545,7 +545,7 @@ export default function AuthPage() {
                       disabled={!isSignupFormValid || loading}
                       className={`mt-2 w-full min-h-[48px] text-white text-sm font-bold uppercase tracking-wider rounded-2xl border-none transition-colors duration-150 font-[inherit] flex items-center justify-center gap-2
                         ${isSignupFormValid && !loading
-                          ? "bg-[#3b63f1] hover:bg-[#2d52e0] cursor-pointer"
+                          ? "bg-ys-brand hover:bg-ys-brand-dark cursor-pointer"
                           : "bg-[#b8c8f8] cursor-not-allowed"}`}
                     >
                       {t("submit.signUp")}

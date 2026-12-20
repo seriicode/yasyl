@@ -26,6 +26,9 @@ dist-ssr
 # Local backend (do not push)
 backend-logistic-part-4/
 
+# Temporary git metadata backup
+.git.bak/
+
 # env files (real secrets — never commit)
 .env*
 !.env.*.example

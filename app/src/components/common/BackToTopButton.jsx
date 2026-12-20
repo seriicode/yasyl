@@ -33,11 +33,11 @@ export default function BackToTopButton() {
         flex items-center justify-center
         w-11 h-11 sm:w-12 sm:h-12
         rounded-full border-none cursor-pointer
-        bg-blue-500 text-white
-        shadow-[0_4px_16px_rgba(59,130,246,0.35)]
+        bg-ys-brand text-white
+        shadow-[0_4px_16px_rgba(31,75,255,0.35)]
         transition-all duration-300 ease-out
-        hover:bg-blue-600 hover:-translate-y-1
-        hover:shadow-[0_8px_24px_rgba(59,130,246,0.45)]
+        hover:bg-ys-brand-dark hover:-translate-y-1
+        hover:shadow-[0_8px_24px_rgba(31,75,255,0.45)]
         active:translate-y-0
         ${visible
           ? "opacity-100 scale-100 pointer-events-auto"

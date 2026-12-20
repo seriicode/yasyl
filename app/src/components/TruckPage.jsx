@@ -149,7 +149,7 @@ export default function TrackPage() {
         </div>
 
         <div className="flex flex-col lg:flex-row gap-6 items-stretch min-w-0">
-          <div className="flex-1 min-w-0 bg-blue-500 rounded-2xl sm:rounded-3xl px-5 sm:px-8 py-8 sm:py-10">
+          <div className="flex-1 min-w-0 bg-ys-navy rounded-[1.75rem] px-5 sm:px-8 py-8 sm:py-10">
             <h1 className="text-2xl font-extrabold text-white mb-2">{t("title")}</h1>
             <p className="text-blue-100 text-sm mb-6">{t("subtitle")}</p>
 
@@ -200,7 +200,7 @@ export default function TrackPage() {
             </div>
           </div>
 
-          <div className="w-full lg:w-[280px] lg:flex-shrink-0 bg-gray-50 border border-gray-100 rounded-2xl sm:rounded-3xl p-5 sm:p-6 flex flex-col items-center text-center gap-4 min-w-0">
+          <div className="w-full lg:w-[280px] lg:flex-shrink-0 ys-card p-5 sm:p-6 flex flex-col items-center text-center gap-4 min-w-0">
             <p className="text-sm font-bold text-gray-900 leading-snug">{t("telegram.title")}</p>
             <a href="https://t.me/yuusell_bot" className="text-blue-500 text-sm font-semibold no-underline hover:underline">
               {t("telegram.bot")}

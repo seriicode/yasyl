@@ -35,17 +35,18 @@ export default function ContactPage() {
   return (
     <>
       <section className="page-container min-w-0 py-6">
-        <div className="flex items-center gap-2 text-sm text-gray-500 mb-6">
-          <a href="/" className="hover:text-blue-500 no-underline text-gray-500">
+        <div className="flex items-center gap-2 text-sm text-ys-muted mb-6">
+          <a href="/" className="hover:text-ys-brand no-underline text-ys-muted">
             {t("common:common.main")}
           </a>
           <span>›</span>
-          <span className="text-gray-900 font-medium">{t("breadcrumb.title")}</span>
+          <span className="text-ys-ink font-medium">{t("breadcrumb.title")}</span>
         </div>
 
-        <div className="bg-gray-50 rounded-2xl sm:rounded-3xl p-5 sm:p-10 flex flex-col lg:flex-row gap-8 lg:gap-12 min-w-0">
+        <div className="ys-card p-5 sm:p-10 flex flex-col lg:flex-row gap-8 lg:gap-12 min-w-0">
           <div className="flex-1">
-            <h1 className="text-3xl font-extrabold text-gray-900 mb-8">{t("title")}</h1>
+            <p className="ys-kicker mb-3">YuuSell</p>
+            <h1 className="ys-title text-ys-ink text-3xl sm:text-4xl mb-8">{t("title")}</h1>
 
             <div className="flex flex-col gap-6">
               <div>
@@ -111,12 +112,12 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <div className="w-full lg:w-112.5 lg:shrink-0 bg-blue-500 rounded-2xl p-5 sm:p-6 flex flex-col gap-4 min-w-0">
+          <div className="w-full lg:w-112.5 lg:shrink-0 bg-ys-navy rounded-[1.35rem] p-5 sm:p-6 flex flex-col gap-4 min-w-0">
             <h2 className="text-white font-bold text-sm uppercase tracking-widest">
               {t("form.title")}
             </h2>
 
-            <div className="flex bg-blue-400/40 rounded-full p-1">
+            <div className="flex bg-white/10 rounded-full p-1">
               {TAB_KEYS.map((tab) => (
                 <button
                   key={tab}
@@ -125,7 +126,7 @@ export default function ContactPage() {
                     flex-1 py-1.5 rounded-full text-xs font-semibold transition-all
                     duration-150 border-none cursor-pointer font-[inherit]
                     ${activeTab === tab
-                      ? "bg-white text-blue-500"
+                      ? "bg-white text-ys-navy"
                       : "bg-transparent text-white hover:bg-white/10"}
                   `}
                 >
@@ -208,7 +209,7 @@ export default function ContactPage() {
 
             <button
               onClick={handleSend}
-              className="w-fit bg-white text-blue-500 text-xs font-bold uppercase tracking-widest px-8 py-2.5 rounded-full border-none cursor-pointer hover:bg-blue-50 transition-colors duration-150 font-[inherit]"
+              className="w-fit bg-white text-ys-navy text-xs font-bold uppercase tracking-widest px-8 py-2.5 rounded-full border-none cursor-pointer hover:bg-slate-100 transition-colors duration-150 font-[inherit]"
             >
               {t("form.send")}
             </button>

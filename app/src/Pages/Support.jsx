@@ -59,10 +59,11 @@ export default function SupportPage() {
 
   return (
     <>
-      <section className="bg-blue-50 py-10 sm:py-16">
-        <div className="page-container min-w-0 text-center">
-          <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">{t("hero.title")}</h1>
-          <p className="text-lg text-gray-600">{t("hero.subtitle")}</p>
+      <section className="page-container min-w-0 pt-8 sm:pt-12 pb-4">
+        <div className="rounded-[1.75rem] bg-ys-navy text-white px-5 py-10 sm:px-10 sm:py-14 text-center">
+          <p className="ys-kicker text-cyan-300 mb-3 justify-center">YuuSell</p>
+          <h1 className="ys-title text-white text-3xl sm:text-4xl mb-4" style={{ color: "#fff" }}>{t("hero.title")}</h1>
+          <p className="text-base sm:text-lg text-slate-200">{t("hero.subtitle")}</p>
         </div>
       </section>
 

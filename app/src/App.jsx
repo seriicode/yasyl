@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Header from "./components/Header";
-import BannerCarousel from "./components/Banner";
+import HeroHome from "./components/HeroHome";
 import Services from "./components/Services";
 import PromoBanner from "./components/Thatsection";
 import ShippingProcess from "./components/Steps";
@@ -42,7 +42,7 @@ import TruckCargoBookingPage from "./truck-cargo-booking/page";
 function HomePage() {
   return (
     <>
-      <BannerCarousel />
+      <HeroHome />
       <Services />
       <PromoBanner />
       <ShippingProcess />
@@ -99,6 +99,9 @@ function App() {
         <Route path="/online-stores" element={<OnlineStoresPage />} />
         <Route path="/aboutus" element={<AboutUsPage />} />
         <Route path="/prohibited-items" element={<ProhibitedItemsPage />} />
+        <Route path="/auto-shipping" element={<TruckCargoPage />} />
+        <Route path="/transport-cargo" element={<TruckCargoPage />} />
+        <Route path="/amazon-fba" element={<ShipNowPage />} />
         <Route path="/calculate" element={<CalculatePage />} />
         <Route path="/create-shipment" element={<CreateShipmentPage />} />
         <Route path="/login" element={<AuthPage />} />

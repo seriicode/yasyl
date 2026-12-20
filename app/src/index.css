@@ -2,6 +2,15 @@
 
 @theme {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ys-ink: #0b1b33;
+  --color-ys-muted: #5c6b80;
+  --color-ys-line: #d9e2ee;
+  --color-ys-bg: #eef3f8;
+  --color-ys-surface: #ffffff;
+  --color-ys-brand: #1f4bff;
+  --color-ys-brand-dark: #1638c7;
+  --color-ys-mint: #0f9f8f;
+  --color-ys-navy: #081426;
 }
 
 /* ── Mobile-first base ───────────────────────────────────────────────────── */
@@ -22,6 +31,8 @@ body {
   min-width: 0;
   overflow-x: clip;
   font-family: var(--font-sans);
+  background: var(--color-ys-bg);
+  color: var(--color-ys-ink);
 }
 
 #root {
@@ -51,10 +62,77 @@ svg {
 /* Shared page wrapper (mobile-first padding, widens at sm+) */
 .page-container {
   width: 100%;
-  max-width: 80rem;
+  max-width: 76rem;
   margin-inline: auto;
   padding-inline: 1rem;
   min-width: 0;
+}
+
+.ys-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-ys-brand);
+}
+
+.ys-title {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.ys-card {
+  background: var(--color-ys-surface);
+  border: 1px solid var(--color-ys-line);
+  border-radius: 1.35rem;
+  box-shadow: 0 10px 30px rgba(11, 27, 51, 0.05);
+}
+
+.ys-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.85rem;
+  padding: 0.7rem 1.2rem;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ys-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ys-btn-primary {
+  background: var(--color-ys-brand);
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(31, 75, 255, 0.28);
+}
+
+.ys-btn-primary:hover {
+  background: var(--color-ys-brand-dark);
+}
+
+.ys-btn-ghost {
+  background: #fff;
+  color: var(--color-ys-ink);
+  border: 1px solid var(--color-ys-line);
+}
+
+.ys-btn-dark {
+  background: var(--color-ys-navy);
+  color: #fff;
 }
 
 @media (min-width: 640px) {

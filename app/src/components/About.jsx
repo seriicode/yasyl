@@ -23,7 +23,7 @@ function StatCard({ value, suffix, label1, label2, started }) {
   const count = useCountUp(value, 2000, started);
   return (
     <div className="text-center">
-      <p className="text-xl sm:text-2xl font-bold text-blue-500">
+      <p className="text-xl sm:text-2xl font-extrabold text-ys-brand">
         {suffix === "$" ? `$${count}Bn+` : `${count}${suffix}`}
       </p>
       <p className="text-sm text-gray-500 mt-1">{label1}</p>
@@ -78,10 +78,11 @@ export default function AboutUs() {
         </div>
 
         <div className="flex-1 min-w-0 w-full">
-          <h2 className="text-2xl sm:text-3xl font-bold text-blue-500 uppercase tracking-wide mb-4">
+          <p className="ys-kicker mb-3">{t("about.kicker")}</p>
+          <h2 className="ys-title text-ys-ink text-3xl sm:text-4xl mb-4">
             {t("about.title")}
           </h2>
-          <p className="text-sm text-gray-500 leading-relaxed mb-8 sm:mb-10 max-w-full lg:max-w-[500px]">
+          <p className="text-sm sm:text-base text-ys-muted leading-relaxed mb-8 sm:mb-10 max-w-full lg:max-w-[500px]">
             {t("about.description")}
           </p>
           <div className="border-t border-gray-100 mb-6 sm:mb-8 max-w-full lg:max-w-[420px]" />

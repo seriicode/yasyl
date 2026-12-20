@@ -1,4 +1,29 @@
 {
+  "hero": {
+    "kicker": "YuuSell Logistics",
+    "title": "Move cargo with a calmer, clearer platform.",
+    "subtitle": "Calculate rates, book air, sea, and truck freight, and follow every shipment from pickup to delivery.",
+    "primaryCta": "Ship now",
+    "secondaryCta": "Calculate a rate",
+    "panelKicker": "Start here",
+    "panelTitle": "What do you need today?",
+    "stats": {
+      "modesValue": "3",
+      "modesLabel": "Freight modes",
+      "countriesValue": "50+",
+      "countriesLabel": "Trade lanes",
+      "trackValue": "Live",
+      "trackLabel": "Shipment tracking"
+    },
+    "actions": {
+      "trackTitle": "Track a parcel",
+      "trackText": "Enter a tracking number and see the latest status.",
+      "calcTitle": "Get a quote",
+      "calcText": "Estimate transit time and cost before you book.",
+      "shipTitle": "Create a shipment",
+      "shipText": "Choose a service and complete booking in a few steps."
+    }
+  },
   "banner": {
     "imageAlt": "Promotional banner {{n}}"
   },

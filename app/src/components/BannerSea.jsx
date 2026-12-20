@@ -35,7 +35,7 @@ export default function SeaHero() {
         <span className="text-gray-900 font-medium">Sea Cargo</span>
       </div>
 
-      <div className="relative rounded-2xl sm:rounded-3xl bg-blue-500 overflow-hidden px-5 py-8 sm:px-10 sm:py-10 min-h-[200px] flex flex-col justify-center">
+      <div className="relative rounded-[1.75rem] bg-ys-navy overflow-hidden px-5 py-8 sm:px-10 sm:py-10 min-h-[200px] flex flex-col justify-center">
 
         <div className="hidden md:block absolute top-4 right-[40%] lg:right-[280px] opacity-80 pointer-events-none">
           <img src="/box-decor.png" alt="" className="w-12 sm:w-16"

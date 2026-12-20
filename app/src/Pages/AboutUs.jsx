@@ -129,7 +129,7 @@ export default function AboutUsPage() {
           <span className="text-gray-900 font-medium">{t("breadcrumb.title")}</span>
         </div>
 
-        <div className="relative bg-blue-500 rounded-2xl sm:rounded-3xl overflow-hidden min-h-[140px] sm:min-h-55
+        <div className="relative bg-ys-navy rounded-[1.75rem] overflow-hidden min-h-[140px] sm:min-h-55
           flex items-center px-5 sm:px-10 py-6 mb-8 sm:mb-12">
           <div className="absolute right-50 top-1/2 -translate-y-1/2
             w-60 h-60 rounded-full border-48 border-white/10" />

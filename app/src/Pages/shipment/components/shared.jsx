@@ -2,9 +2,9 @@ import { LuChevronDown, LuChevronRight } from "react-icons/lu";
 
 export function FormBlock({ title, children }) {
   return (
-    <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
-      <div className="px-4 sm:px-6 py-4 border-b border-gray-100">
-        <h3 className="text-sm font-bold text-gray-900">{title}</h3>
+    <div className="ys-card overflow-hidden">
+      <div className="px-4 sm:px-6 py-4 border-b border-ys-line">
+        <h3 className="text-sm font-bold text-ys-ink">{title}</h3>
       </div>
       <div className="px-4 sm:px-6 py-4">{children}</div>
     </div>

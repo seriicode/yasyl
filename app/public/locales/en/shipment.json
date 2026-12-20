@@ -116,6 +116,8 @@
     "save": "Save"
   },
   "calculate": {
+    "title": "Calculate a rate",
+    "subtitle": "Choose origin, destination, and cargo details to estimate transit time and price.",
     "sidebarHint": "Here you can find out the approximate delivery time",
     "resultTitle": "Calculation Result",
     "deliveryTime": "Delivery time",

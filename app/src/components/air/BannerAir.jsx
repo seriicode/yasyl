@@ -18,7 +18,7 @@ export default function AirHero() {
       </div>
 
       <div
-        className="relative rounded-2xl sm:rounded-3xl bg-blue-500 overflow-hidden
+        className="relative rounded-[1.75rem] bg-ys-navy overflow-hidden
           px-5 py-10 sm:px-10 sm:py-14 lg:px-14 lg:py-16
           w-full max-w-[1920px] mx-auto aspect-[24/7]
           min-h-[440px] sm:min-h-[500px] lg:min-h-0 lg:h-[560px]

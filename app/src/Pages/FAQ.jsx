@@ -164,6 +164,11 @@ export default function FAQPage() {
           <span className="text-gray-900 font-medium">{t("breadcrumb.title")}</span>
         </nav>
 
+        <div className="mb-8 max-w-2xl">
+          <p className="ys-kicker mb-3">YuuSell</p>
+          <h1 className="ys-title text-ys-ink text-3xl sm:text-4xl">{t("breadcrumb.title")}</h1>
+        </div>
+
         <div className="lg:hidden mb-8 sm:mb-10">
           <div className="flex gap-2 overflow-x-auto pb-2 -mx-0.5 px-0.5 scrollbar-none snap-x snap-mandatory">
             {faqData.map((section) => (

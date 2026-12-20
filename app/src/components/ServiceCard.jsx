@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { LuArrowUpRight } from "react-icons/lu";
 
 export default function ServiceCard({ service, className = "" }) {
   const { t } = useTranslation();
@@ -8,33 +9,35 @@ export default function ServiceCard({ service, className = "" }) {
 
   return (
     <article
-      className={`flex flex-col h-full min-w-0 rounded-lg md:rounded-xl lg:rounded-2xl border border-gray-100 bg-white shadow-sm overflow-hidden ${className}`}
+      className={`ys-card group flex flex-col h-full min-w-0 overflow-hidden ${className}`}
     >
-      <div className="relative w-full aspect-[3/2] md:aspect-[5/3] overflow-hidden shrink-0">
+      <div className="relative w-full aspect-[16/10] overflow-hidden shrink-0">
         <img
           src={service.image}
           alt={title}
-          className="w-full h-full max-w-full object-cover"
+          className="w-full h-full max-w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
+        <div className="absolute inset-0 bg-gradient-to-t from-ys-navy/50 to-transparent" />
       </div>
 
-      <div className="flex flex-col flex-1 p-2 md:p-4 lg:p-5 min-w-0">
-        <h3 className="text-[11px] md:text-base font-bold text-gray-900 uppercase leading-tight mb-1 md:mb-2 shrink-0 line-clamp-2 md:line-clamp-none">
+      <div className="flex flex-col flex-1 p-4 sm:p-5 min-w-0">
+        <h3 className="text-base sm:text-lg font-extrabold text-ys-ink tracking-tight leading-tight mb-2">
           {title}
         </h3>
 
-        <p className="text-[10px] md:text-sm text-gray-500 leading-snug md:leading-relaxed mb-2 md:mb-4 min-w-0 break-words flex-1 line-clamp-2 md:line-clamp-none">
+        <p className="text-sm text-ys-muted leading-relaxed mb-4 min-w-0 flex-1">
           {description}
         </p>
 
         <Link
           to={service.path}
-          className="inline-flex items-center justify-center w-full shrink-0 min-h-[32px] md:min-h-[44px] mt-auto
-            bg-gray-900 text-white text-[9px] md:text-xs font-semibold uppercase tracking-wide md:tracking-wider
-            px-2 py-1.5 md:px-5 md:py-2.5 rounded md:rounded-lg
-            hover:bg-blue-600 transition-colors duration-150 no-underline"
+          className="inline-flex items-center justify-between w-full shrink-0 min-h-[44px] mt-auto
+            bg-ys-navy text-white text-sm font-semibold
+            px-4 py-2.5 rounded-full
+            hover:bg-ys-brand transition-colors duration-150 no-underline"
         >
           {t("serviceCard.moreDetails")}
+          <LuArrowUpRight className="w-4 h-4" />
         </Link>
       </div>
     </article>

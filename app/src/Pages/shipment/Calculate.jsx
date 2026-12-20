@@ -132,10 +132,16 @@ export default function CalculatePage() {
   return (
     <>
       <section className="page-container min-w-0 py-6">
-        <div className="flex items-center gap-2 text-sm text-gray-500 mb-8">
-          <a href="/" className="hover:text-blue-500 no-underline text-gray-500">{t("breadcrumb.main")}</a>
+        <div className="flex items-center gap-2 text-sm text-ys-muted mb-6">
+          <a href="/" className="hover:text-ys-brand no-underline text-ys-muted">{t("breadcrumb.main")}</a>
           <span>›</span>
-          <span className="text-gray-900 font-medium">{t("breadcrumb.calculate")}</span>
+          <span className="text-ys-ink font-medium">{t("breadcrumb.calculate")}</span>
+        </div>
+
+        <div className="mb-8 max-w-2xl">
+          <p className="ys-kicker mb-3">YuuSell</p>
+          <h1 className="ys-title text-ys-ink text-3xl sm:text-4xl mb-3">{t("calculate.title")}</h1>
+          <p className="text-sm sm:text-base text-ys-muted">{t("calculate.subtitle")}</p>
         </div>
 
         <div className="flex flex-col lg:flex-row gap-6 items-stretch min-w-0">
@@ -222,8 +228,8 @@ export default function CalculatePage() {
           </div>
 
           <div className="w-full lg:w-70 lg:shrink-0 lg:sticky lg:top-24 flex flex-col gap-4 min-w-0">
-            <div className="bg-teal-50 border border-teal-100 rounded-2xl p-5">
-              <p className="text-sm font-semibold text-teal-800 mb-4">
+            <div className="bg-ys-navy text-white rounded-[1.35rem] p-5">
+              <p className="text-sm font-semibold text-slate-200 mb-4">
                 {t("calculate.sidebarHint")}
               </p>
               <div className="flex flex-col sm:flex-row flex-wrap gap-2">
@@ -233,8 +239,8 @@ export default function CalculatePage() {
                   disabled={calculating}
                   className={`flex items-center justify-center gap-2 text-white text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-full border-none font-[inherit] transition-colors
                     ${calculating
-                      ? "bg-teal-300 cursor-not-allowed"
-                      : "bg-teal-500 cursor-pointer hover:bg-teal-600"}`}
+                      ? "bg-ys-brand/50 cursor-not-allowed"
+                      : "bg-ys-brand cursor-pointer hover:bg-ys-brand-dark"}`}
                 >
                   {calculating ? (
                     <>
@@ -251,7 +257,7 @@ export default function CalculatePage() {
                 <button
                   type="button"
                   onClick={handleCreateParcel}
-                  className="flex items-center gap-2 bg-white text-teal-600 text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-full border border-teal-200 cursor-pointer hover:bg-teal-50 transition-colors font-[inherit]"
+                  className="flex items-center gap-2 bg-white text-ys-navy text-xs font-bold uppercase tracking-wider px-4 py-2.5 rounded-full border-none cursor-pointer hover:bg-slate-100 transition-colors font-[inherit]"
                 >
                   {t("actions.create")}
                 </button>

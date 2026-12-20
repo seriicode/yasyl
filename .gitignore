@@ -24,6 +24,8 @@ Thumbs.db
 
 # Nested git metadata backups
 **/.git.bak/
+app/.git.bak/
+**/.git.bak
 
 # Local junk
 .sixth/
