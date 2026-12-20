@@ -1,0 +1,115 @@
+{
+  "terms": {
+    "breadcrumb": "Terms of Service",
+    "title": "Terms of Service",
+    "intro": [
+      "Welcome to YuuSell. These Terms of Service (\"Terms\") govern your access to and use of the website, mobile applications, and software platform (collectively, the \"Platform\") operated by YuuSell LLC (\"YuuSell\", \"we\", \"us\", or \"our\"), a registered Delaware limited liability company.",
+      "By creating an account, topping up your wallet, or purchasing any shipping label through the Platform, you agree to be bound by these Terms."
+    ],
+    "sections": [
+      {
+        "title": "1. Nature of Our Services",
+        "intro": "YuuSell is a Software-as-a-Service (SaaS) and technology provider. The Platform aggregates and provides API integrations with independent third-party licensed shipping carriers, including but not limited to FedEx, Aramex, and SF Express (collectively, \"Carriers\").",
+        "items": [
+          "YuuSell is NOT a logistics provider, freight forwarder, or customs broker.",
+          "YuuSell does NOT own, operate, or lease cargo trucks, delivery fleets, or physical warehouses.",
+          "YuuSell never takes physical possession of, handles, or stores any packages or cargo."
+        ]
+      },
+      {
+        "title": "2. Carrier of Record & Absolute Limitation of Liability",
+        "intro": "The independent Carrier selected by the User at the time of label generation is the sole \"Carrier of Record\" for the shipment.",
+        "items": [
+          "All physical transit, handling, routing, sorting, customs clearance, and delivery are executed entirely by the Carrier.",
+          "YuuSell acts strictly as an intermediary technology interface and assumes ZERO legal or financial liability for any lost, stolen, damaged, delayed, misrouted, destroyed, or confiscated packages.",
+          "In the event of cargo loss or damage, the User agrees to file claims directly with the respective Carrier in accordance with that Carrier's terms of carriage (e.g., FedEx Terms of Carriage). YuuSell's total liability under any circumstances is strictly limited to the software fee paid to YuuSell for that specific transaction."
+        ]
+      },
+      {
+        "title": "3. Customs and Compliance",
+        "intro": "For international and cross-border shipments, the User is solely and entirely responsible for ensuring legal compliance. This includes providing accurate customs declarations, detailed item descriptions, accurate values, and correct Harmonized System (HS) codes.",
+        "items": [
+          "Any fines, penalties, additional taxes, or legal actions resulting from restricted, prohibited, counterfeit, or misdeclared goods are the sole financial responsibility of the User."
+        ]
+      },
+      {
+        "title": "4. Carrier Audits & Weight/Dimension Adjustments",
+        "intro": "All shipping rates displayed on the Platform are estimates based on the weight and dimensions entered by the User.",
+        "items": [
+          "All packages are subject to physical auditing, measuring, and re-weighing by the respective Carriers at their hubs.",
+          "If a Carrier determines that a package's actual weight or dimensional volume exceeds the numbers entered by the User, the Carrier will issue a billing adjustment (\"Carrier Adjustment\").",
+          "The User explicitly authorizes YuuSell to automatically deduct the financial difference of any Carrier Adjustment from the User's digital YuuSell wallet balance or charge the connected payment method via Stripe."
+        ]
+      },
+      {
+        "title": "5. Account Security and Fraud",
+        "content": "Users must maintain strict security over their login credentials. YuuSell employs automated risk monitoring via Stripe Radar. Any account suspected of fraudulent activities, using stolen payment cards, or abusing the Carrier infrastructure will be terminated immediately, and remaining balances will be frozen."
+      },
+      {
+        "title": "6. Governing Law",
+        "content": "These Terms shall be governed by and construed in accordance with the laws of the State of Delaware, United States, without regard to its conflict of law principles."
+      }
+    ],
+    "contact": {
+      "heading": "Contact Information:",
+      "company": "YuuSell LLC",
+      "emailLabel": "Email:",
+      "email": "support@yuusell.com",
+      "addressLabel": "Address:",
+      "address": "254 Chapman Rd, Ste 208 #16803, Newark, DE 19702"
+    }
+  },
+  "refund": {
+    "breadcrumb": "Refund & Cancellation Policy",
+    "title": "Refund & Cancellation Policy",
+    "intro": [
+      "At YuuSell LLC (\"YuuSell\"), we strive to provide a seamless digital shipping label generation experience. Because our Platform delivers instant digital products (shipping labels via API), our refund policy is strictly bound by the rules of the integrated independent shipping carriers (FedEx, Aramex, SF Express, etc.)."
+    ],
+    "sections": [
+      {
+        "title": "1. Label Cancellation (\"Voiding\")",
+        "intro": "If you generate a shipping label through YuuSell but choose not to use it, you must immediately request a cancellation (\"Void\") through your YuuSell user dashboard before the package is scanned or handed over to the carrier.",
+        "items": [
+          {
+            "label": "Unused Labels:",
+            "text": "A label can only be voided if it has NOT been scanned, collected, or physically processed by the Carrier's network."
+          },
+          {
+            "label": "Timeframe for Void Requests:",
+            "text": "Void requests must typically be submitted within fourteen (14) days of the label generation date."
+          }
+        ]
+      },
+      {
+        "title": "2. Carrier Approval and Refund Processing Timeline",
+        "intro": "YuuSell does not directly hold or control the label fees; funds are transmitted to the respective Carrier system.",
+        "items": [
+          "Once a User clicks \"Void Label,\" the request is electronically transmitted to the Carrier (e.g., FedEx API) for validation.",
+          "The Carrier must audit and confirm that the label was never used in their system. This carrier verification process can take between 7 to 14 business days.",
+          "Once the Carrier officially approves the void request, the funds will be instantly credited back to your YuuSell digital wallet balance for future use."
+        ]
+      },
+      {
+        "title": "3. Non-Refundable Situations",
+        "intro": "No refunds or wallet credits will be issued by YuuSell under the following circumstances:",
+        "items": [
+          "The label has already been scanned, picked up, or entered into the Carrier's tracking system.",
+          "The shipment was confiscated, destroyed, or returned by customs due to prohibited items, lack of proper commercial documentation, or incorrect declarations made by the User.",
+          "The package was abandoned or refused by the final recipient."
+        ]
+      },
+      {
+        "title": "4. Wallet Balance Refunds",
+        "content": "Funds deposited into your YuuSell digital wallet via Stripe are meant for shipping label purchases. If you wish to withdraw your unused available wallet balance back to your original payment card, please contact support@yuusell.com. Approved manual wallet refunds will be processed via Stripe to the original card within 5-10 business days, minus any standard credit card processing or processing fees."
+      }
+    ],
+    "contact": {
+      "heading": "Contact Information:",
+      "company": "YuuSell LLC",
+      "emailLabel": "Email:",
+      "email": "support@yuusell.com",
+      "addressLabel": "Address:",
+      "address": "254 Chapman Rd, Ste 208 #16803, Newark, DE 19702"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Dependencies and builds
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/coverage/
+
+# Secrets
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Logs and caches
+**/*.log
+**/.vite/
+**/.turbo/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Nested git metadata backups
+**/.git.bak/
+
+# Local junk
+.sixth/
+app/tmp-screenshots/
